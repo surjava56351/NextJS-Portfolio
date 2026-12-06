@@ -33,4 +33,12 @@ export const ExperienceData = [
     description: "At CyberSWIFT, I specialized in building location-aware applications with robust offline capabilities, leveraging my expertise in both iOS (Swift, Objective-C) and Flutter frameworks. Over this intensive year, I architected and implemented advanced mapping solutions using MapKit, Google Maps SDK, and Mapbox—customizing overlays, clustering, and real-time GPS tracking for logistics and on-demand service apps. A key achievement was designing an offline-first database system using Realm and Core Data, enabling seamless synchronization and ensuring 100% functionality even in low-connectivity scenarios, which reduced user drop-offs by 35%. I also led the migration of a legacy iOS app to Flutter, unifying codebases while implementing Firebase Realtime Database for cross-platform data consistency. Collaborating with backend teams, I optimized WebSocket-based live location sharing, cutting latency by 50% for 10K+ concurrent users. This role deepened my expertise in geofencing, background location updates, and state management (Provider/Bloc in Flutter), while sharpening my ability to solve complex data synchronization challenges",
     side: "right",
   },
+   {
+    companyName: "Infosys",
+    location: "Kolkata, India",
+    role: "Technology Lead",
+    fromTo: "March 2022 - Present",
+    description: "Technology Lead at Infosys with deep roots in mobile development, progressing from native iOS to leading cross-platform Flutter apps and Python automation. AI-ready and focused on integrating generative AI workflows and smart tooling to build scalable, efficient software.",
+    side: "left",
+  },
 ];

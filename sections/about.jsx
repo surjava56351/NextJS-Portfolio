@@ -130,15 +130,14 @@ const About = () => {
                   </p>
                 </div>
                 <p className='text-center md:text-left text-[#c72c6c] dark:text-[#07d0e5]'>
-                  24{" "}
+                  50{" "}
                 </p>
               </div>
             </div>
 
             <div className='mt-5 justify-evenly text-justify'>
               <p className='text-gray-600 dark:text-gray-300'>
-              Full-Stack Mobile Developer with 7+ years of expertise in iOS development and a strong foundation in computer science. Passionate about building scalable, user-centric applications, with experience across startups (Encoders Technologies, CyberSWIFT) and enterprises (Infosys). Proven track record in mobile app development, e-commerce solutions, and banking applications (HSBC Kinetic). Combines technical proficiency in Swift, Objective-C, and modern frameworks with a commitment to clean code and agile methodologies. Eager to leverage cross-functional skills in a collaborative environment to solve complex problems and deliver impactful digital experiences.
-              </p>
+                Technology Lead & Full-Stack Mobile Developer with 7+ years of experience building scalable iOS and cross-platform Flutter applications across startups (Encoders Technologies, CyberSWIFT) and global enterprises (Infosys). Proven track record delivering high-security banking apps (HSBC Kinetic) and e-commerce solutions. Combines expertise in Flutter, Dart, Swift, and Objective-C with Python automation, modern AI workflows, and clean architecture. Committed to agile delivery and solving complex engineering challenges to create impactful digital experiences.              </p>
             </div>
           </div>
         </div>

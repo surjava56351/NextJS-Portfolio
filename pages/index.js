@@ -73,11 +73,11 @@ const Home = () => {
           <SocialMedia />
 
           {/* LatestBlog */}
-          <LatestBlogs />
+          {/* <LatestBlogs /> */}
           {/* Apps */}
-          <Apps />
+          {/* <Apps /> */}
           {/* Send Mail */}
-          <SendMail />
+          {/* <SendMail /> */}
           {/* Footer */}
           <Footer />
           <div className="z-40">
